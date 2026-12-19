@@ -18,6 +18,7 @@ dependencies = [
     "google-api-python-client",
     "mutagen",
     "PyMySQL",
+    "pymupdf",
     "python-dateutil",
     "jsonschema",
     "python-pptx",
